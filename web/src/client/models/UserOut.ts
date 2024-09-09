@@ -8,6 +8,7 @@ export type UserOut = {
     is_active?: boolean;
     is_superuser?: boolean;
     full_name?: (string | null);
+    language?: string;
     id: number;
 };
 
